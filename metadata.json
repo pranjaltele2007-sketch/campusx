@@ -1,0 +1,6 @@
+{
+  "name": "CampusX",
+  "description": "CampusX — A secure, campus-exclusive marketplace at MITAOE, Pune that helps students buy, sell, and exchange second-hand books and college essentials at affordable prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
